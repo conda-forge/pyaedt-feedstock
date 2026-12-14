@@ -108,7 +108,7 @@ outputs:
         - requests
         - rpyc >=6.0.0
         - scikit-rf >=0.30.0
-        - tables
+        - pytables
         - typer >=0.20.0
     test:
       imports:
