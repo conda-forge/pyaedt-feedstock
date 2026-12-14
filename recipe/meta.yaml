@@ -10,7 +10,7 @@ source:
   sha256: a4b66fe3b1a224bd56abfdb0c813f09037042dcdadd4cd16e8d77830be49f212
 
 build:
-  skip: true  # [osx or py<310]
+  skip: true  # [osx or py<312]
   number: 0
 
 outputs:
