@@ -1,5 +1,5 @@
 {% set name = "pyaedt" %}
-{% set version = "1.10.0" %}
+{% set version = "1.11.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyaedt-{{ version }}.tar.gz
-  sha256: 0eb9d202322fed3c610a3e03cc99a85714747f55c31a72c66ccd14259a8f0853
+  sha256: a4b66fe3b1a224bd56abfdb0c813f09037042dcdadd4cd16e8d77830be49f212
 
 build:
-  skip: true  # [osx or py<310]
+  skip: true  # [osx or py<312]
   number: 0
 
 outputs:
@@ -33,7 +33,7 @@ outputs:
         - grpcio >=1.50.0
         - jsonschema
         - numpy >=1.20.0
-        - psutil >=6.0.0
+        - psutil >=6.1.0
         - pydantic >=2.6.4,<2.14
         - pyyaml
         - pyedb >=0.75.0
