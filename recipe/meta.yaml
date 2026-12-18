@@ -1,5 +1,5 @@
 {% set name = "pyaedt" %}
-{% set version = "1.11.0" %}
+{% set version = "1.12.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyaedt-{{ version }}.tar.gz
-  sha256: a4b66fe3b1a224bd56abfdb0c813f09037042dcdadd4cd16e8d77830be49f212
+  sha256: 19bf40d3f54dbb29b0638d8bdcf749721e5d73357878df85d5ff3479b2d90d1b
 
 build:
   skip: true  # [osx or py<312]
